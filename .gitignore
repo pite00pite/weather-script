@@ -1,0 +1,8 @@
+# Ignore everything in the home directory by default
+# 默认忽略主目录中的所有文件
+*
+
+# Explicitly track only project files
+# 仅显式追踪项目文件
+!.gitignore
+!weather.py
